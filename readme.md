@@ -1,1 +1,1 @@
-hello
+this is as sample to learn git and github
