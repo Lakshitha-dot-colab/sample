@@ -1,1 +1,1 @@
-this is as sample to learn git and github
+# this is the data
