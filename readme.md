@@ -1,1 +1,3 @@
-this is as sample to learn git and github
+
+
+hello main
